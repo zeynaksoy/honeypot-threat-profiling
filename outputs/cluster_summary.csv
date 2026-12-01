@@ -1,0 +1,6 @@
+cluster_id,profile_name,actor_count,actor_pct,sample_ips,mean_total_events,mean_session_count,mean_login_attempts,mean_failed_logins,mean_success_logins,mean_login_success_rate,mean_unique_usernames,mean_unique_passwords,mean_command_count,mean_unique_commands,mean_avg_cmds_per_session,mean_download_count,mean_avg_session_duration,mean_recon_cmd_ratio,mean_malware_cmd_ratio,mean_persistence_cmd_ratio
+0,Malware / Botnet Dropper,16,24.24,"172.16.99.252, 198.51.100.30, 198.51.100.31",34.812,2.625,5.125,2.562,2.562,0.469,0.938,1.875,18.125,9.875,6.604,6.312,43.296,0.268,0.538,0.0
+1,Interactive / Persistence Attacker,13,19.7,"103.27.14.251, 203.0.113.50, 203.0.113.51",31.846,2.692,2.692,0.0,2.692,1.0,1.0,1.0,23.462,11.923,9.064,0.308,216.144,0.402,0.0,0.598
+2,Brute-Force Credential Bot,20,30.3,"185.220.101.10, 185.220.101.11, 185.220.101.12",65.95,5.95,54.05,54.05,0.0,0.0,9.8,11.85,0.0,0.0,0.0,0.0,7.706,0.0,0.0,0.0
+3,Automated Reconnaissance,16,24.24,"45.155.205.20, 45.155.205.21, 45.155.205.22",26.75,3.062,3.062,0.0,3.062,1.0,1.0,1.0,17.562,9.25,5.729,0.0,20.497,1.0,0.0,0.0
+4,Malware / Botnet Dropper (2),1,1.52,91.240.118.250,71.0,1.0,40.0,39.0,1.0,0.025,1.0,40.0,24.0,24.0,24.0,5.0,600.0,0.5,0.208,0.25
